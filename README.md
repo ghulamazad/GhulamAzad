@@ -44,7 +44,7 @@ I'm a backend engineer who enjoys building services and APIs with Java and Go. I
 **Infrastructure & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,github,bash,vim&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,github,bash,vim,nix&theme=light" />
 </p>
 
 ---
