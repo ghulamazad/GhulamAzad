@@ -8,9 +8,6 @@ I'm a backend engineer who enjoys building services and APIs with Java and Go. I
   <a href="https://www.linkedin.com/in/ghulamazad/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:muhammadghulamazad@proton.me">
-    <img src="https://img.shields.io/badge/Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" />
-  </a>
 </p>
 
 ---
